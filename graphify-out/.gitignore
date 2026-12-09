@@ -1,0 +1,6 @@
+# Local machine state, per-run caches and dated build snapshots — not shared
+cache/
+.graphify_root
+.graphify_labels.json.sig
+.graphify_partition_cache.json
+[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9]/
